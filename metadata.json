@@ -1,0 +1,9 @@
+{
+  "name": "Copy of TechLab - Device Info & AI Tools",
+  "description": "A modern, comprehensive device dashboard featuring real-time system stats, hardware tests, smart tools, and Gemini-powered intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
